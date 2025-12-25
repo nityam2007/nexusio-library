@@ -1,0 +1,26 @@
+# Compiled files
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+.pio/
+
+# Temporary
+*.tmp
+*.bak
+*.log
